@@ -1,0 +1,4 @@
+{% for job in jobs %}
+    <h3>{{ job.title }}</h3>
+    <a href="{% url 'apply_job' job.id %}">Apply Now</a>
+{% endfor %}
